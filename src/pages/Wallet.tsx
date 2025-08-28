@@ -6,7 +6,7 @@ import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { useWallet } from '@/hooks/useWallet';
 import { useToast } from '@/hooks/use-toast';
 import { useAuth } from '@/contexts/AuthContext';
-import { UserDataManager } from '@/components/UserDataManager';
+import UserDataManager from '@/components/UserDataManager';
 
 const Wallet = () => {
   const navigate = useNavigate();
